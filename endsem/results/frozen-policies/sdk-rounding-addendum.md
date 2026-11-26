@@ -1,0 +1,3 @@
+## Technical serialization addendum
+
+After generation began, one local Laya response was rejected because the pinned SDK rounded two binary probabilities to 0.2929 and 0.7070 (sum 0.9999). The acceptance tolerance was corrected from 0.00001 to 0.000100001, matching four-decimal serialization. The raw probabilities and the positive feature scores are preserved exactly. No model was retrained, and no feature definition, inference setting, fitted policy or answer scorer changed. This fix used no Qwen test correctness information. The original pre-test lock and validator are retained alongside the addendum; the current seal records the validator correction.

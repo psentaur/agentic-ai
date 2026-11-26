@@ -1,0 +1,18 @@
+{
+  "created_at": "2026-11-18T18:28:16.644312+00:00",
+  "phase": "held_out_test",
+  "freeze_sha256": "cf6fad8bfbd2faceb6233782aab2b31b5b22cff715a2d5e2588e51f9f036eebf",
+  "problem_groups": 150,
+  "policy_refitting": false,
+  "primary_scores_changed": false,
+  "new_human_judgments_generated": 0,
+  "inputs": {
+    "outputs/experiment-next/final-evaluation/held-out-results/metrics.json": "124ba6e2b190789b1d105bcc9a3a7c40d2ed1dc606068334ed0a1a8f38f00a23",
+    "outputs/experiment-next/final-evaluation/held-out-results/conditions/summary.csv": "d8af2acbb41b7bc818dadea38353ba24a032d6cfd195698b9cd670480a6831bb",
+    "outputs/experiment-next/final-evaluation/held-out-results/format-sensitivity/summary.csv": "1f9afdca5844678beff876aa57fb96601c72969fa4ef63afb8f9fcff63654aaa"
+  },
+  "maker": "work/experiment-next/plot_endsem_diagnostics.py",
+  "maker_sha256": "7447b06bd3ad0619fe4493ed0610d90ce038031c267dee8a521696a2c38da948",
+  "format_sensitivity": "Frozen numbered-prefix diagnostic; not arbitrary number extraction",
+  "uncertainty": "Existing grouped bootstrap intervals; exploratory and unadjusted"
+}

@@ -1,0 +1,674 @@
+{
+  "checked_at": "2026-11-18T18:28:19.918059+00:00",
+  "passed": true,
+  "freeze_sha256": "cf6fad8bfbd2faceb6233782aab2b31b5b22cff715a2d5e2588e51f9f036eebf",
+  "core_responses": 11500,
+  "heldout_responses": 6900,
+  "independent_problem_groups": 150,
+  "questions_per_policy_per_model": 450,
+  "policies_per_model": 9,
+  "predictions_checked": 8100,
+  "selected_response_correctness_and_tokens_match": true,
+  "summary_and_language_tables_match_predictions": true,
+  "paired_difference_point_estimates_match": true,
+  "intervals_recomputed": false,
+  "policies_refitted": false,
+  "new_human_judgments_generated": 0,
+  "explanation_validity_checked": false,
+  "budget_counts": [
+    {
+      "model": "qwen3-1.7b",
+      "policy": "accuracy_router",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 73,
+        "8": 77,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "accuracy_router",
+      "language": "en",
+      "counts": {
+        "0": 23,
+        "2": 0,
+        "4": 49,
+        "8": 0,
+        "16": 78
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "accuracy_router",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 64,
+        "16": 86
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "accuracy_router_without_language",
+      "language": "bn",
+      "counts": {
+        "0": 12,
+        "2": 26,
+        "4": 29,
+        "8": 0,
+        "16": 83
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "accuracy_router_without_language",
+      "language": "en",
+      "counts": {
+        "0": 9,
+        "2": 29,
+        "4": 31,
+        "8": 0,
+        "16": 81
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "accuracy_router_without_language",
+      "language": "te",
+      "counts": {
+        "0": 14,
+        "2": 19,
+        "4": 36,
+        "8": 0,
+        "16": 81
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "always_8",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 150,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "always_8",
+      "language": "en",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 150,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "always_8",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 150,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "dev_best_global",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 150
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "dev_best_global",
+      "language": "en",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 150
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "dev_best_global",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 150
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "dev_best_language",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 150,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "dev_best_language",
+      "language": "en",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 150
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "dev_best_language",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 150
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "laya_accuracy_router",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 25,
+        "4": 0,
+        "8": 125,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "laya_accuracy_router",
+      "language": "en",
+      "counts": {
+        "0": 23,
+        "2": 121,
+        "4": 0,
+        "8": 0,
+        "16": 6
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "laya_accuracy_router",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 150,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "laya_router",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 81,
+        "4": 69,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "laya_router",
+      "language": "en",
+      "counts": {
+        "0": 29,
+        "2": 119,
+        "4": 2,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "laya_router",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 139,
+        "4": 11,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "router",
+      "language": "bn",
+      "counts": {
+        "0": 8,
+        "2": 120,
+        "4": 0,
+        "8": 0,
+        "16": 22
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "router",
+      "language": "en",
+      "counts": {
+        "0": 8,
+        "2": 122,
+        "4": 0,
+        "8": 0,
+        "16": 20
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "router",
+      "language": "te",
+      "counts": {
+        "0": 86,
+        "2": 35,
+        "4": 0,
+        "8": 0,
+        "16": 29
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "router_without_language",
+      "language": "bn",
+      "counts": {
+        "0": 8,
+        "2": 120,
+        "4": 0,
+        "8": 0,
+        "16": 22
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "router_without_language",
+      "language": "en",
+      "counts": {
+        "0": 8,
+        "2": 122,
+        "4": 0,
+        "8": 0,
+        "16": 20
+      }
+    },
+    {
+      "model": "qwen3-1.7b",
+      "policy": "router_without_language",
+      "language": "te",
+      "counts": {
+        "0": 7,
+        "2": 114,
+        "4": 0,
+        "8": 0,
+        "16": 29
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "accuracy_router",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 135,
+        "8": 0,
+        "16": 15
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "accuracy_router",
+      "language": "en",
+      "counts": {
+        "0": 77,
+        "2": 0,
+        "4": 0,
+        "8": 43,
+        "16": 30
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "accuracy_router",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 133,
+        "8": 0,
+        "16": 17
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "accuracy_router_without_language",
+      "language": "bn",
+      "counts": {
+        "0": 40,
+        "2": 4,
+        "4": 81,
+        "8": 25,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "accuracy_router_without_language",
+      "language": "en",
+      "counts": {
+        "0": 43,
+        "2": 6,
+        "4": 76,
+        "8": 25,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "accuracy_router_without_language",
+      "language": "te",
+      "counts": {
+        "0": 34,
+        "2": 6,
+        "4": 78,
+        "8": 32,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "always_8",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 150,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "always_8",
+      "language": "en",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 150,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "always_8",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 0,
+        "8": 150,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "dev_best_global",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 150,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "dev_best_global",
+      "language": "en",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 150,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "dev_best_global",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 150,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "dev_best_language",
+      "language": "bn",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 150,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "dev_best_language",
+      "language": "en",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "dev_best_language",
+      "language": "te",
+      "counts": {
+        "0": 0,
+        "2": 0,
+        "4": 150,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "laya_accuracy_router",
+      "language": "bn",
+      "counts": {
+        "0": 29,
+        "2": 0,
+        "4": 121,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "laya_accuracy_router",
+      "language": "en",
+      "counts": {
+        "0": 88,
+        "2": 19,
+        "4": 0,
+        "8": 43,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "laya_accuracy_router",
+      "language": "te",
+      "counts": {
+        "0": 46,
+        "2": 0,
+        "4": 104,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "laya_router",
+      "language": "bn",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "laya_router",
+      "language": "en",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "laya_router",
+      "language": "te",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "router",
+      "language": "bn",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "router",
+      "language": "en",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "router",
+      "language": "te",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "router_without_language",
+      "language": "bn",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "router_without_language",
+      "language": "en",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    },
+    {
+      "model": "qwen3-4b",
+      "policy": "router_without_language",
+      "language": "te",
+      "counts": {
+        "0": 150,
+        "2": 0,
+        "4": 0,
+        "8": 0,
+        "16": 0
+      }
+    }
+  ],
+  "input_hashes": {
+    "metrics.json": "124ba6e2b190789b1d105bcc9a3a7c40d2ed1dc606068334ed0a1a8f38f00a23",
+    "predictions.csv": "61f5ba53f5959a694aba7f89562718f91f26a75b65967a18e06b64bbe2be7d35",
+    "summary.csv": "13d16de84a31b56c106b007dd08c84c5996fa7538980de39ee28a73e1e112c8d",
+    "language-summary.csv": "cf06b74944ca1eebcd6f5351a02c0dac3e0b21420f003a033fd9476fed2ae1dd"
+  }
+}

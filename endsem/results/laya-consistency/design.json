@@ -1,0 +1,38 @@
+{
+  "created_at": "2026-11-14T09:46:26.373569+00:00",
+  "design_sha256": "22062fba96ef562d4fc44d1eee811e68cd3c086bb6b4aed187bbe47911605a40",
+  "design": {
+    "classification": "exploratory descriptive feature audit, not a preregistered primary result",
+    "scope": "All 250 matched question IDs; development and test summaries kept separate",
+    "decision_threshold": 0.5,
+    "threshold_ties": "score equal to 0.5 is high",
+    "comparison_languages": [
+      "bn",
+      "te"
+    ],
+    "reference_language": "en",
+    "features": [
+      "fraction_or_percent",
+      "rate_or_equal_groups",
+      "unit_conversion",
+      "comparison_relationship",
+      "part_whole",
+      "linked_intermediate"
+    ],
+    "statistics": [
+      "mean score",
+      "mean absolute score difference",
+      "threshold agreement"
+    ],
+    "correctness_labels_or_solver_answers_used": false,
+    "policies_or_features_refitted": false,
+    "english_is_not_a_gold_label": true,
+    "does_not_measure": [
+      "Feature accuracy",
+      "Probability calibration",
+      "Explanation correctness",
+      "Pure causal effect of translation"
+    ],
+    "collection_timing": "Recorded after all feature caches were collected and before this summary was computed"
+  }
+}

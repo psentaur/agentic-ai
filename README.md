@@ -1,8 +1,10 @@
 # Indic explanation-budget study
 
-This workspace implements the agreed four-person project plan. **Person 2's local preliminary milestone is complete: 2,300 genuine responses across 50 matched IDs and both models.** Both models ran with NF4 on the RTX 4060 Laptop GPU. See [the local handoff](results/local-nf4-v1/HANDOFF.md), [pilot results](results/local-nf4-v1/analysis/pilot/both-models/report.md), and [validation](results/local-nf4-v1/validation.json). No held-out inference or router training has run.
+**The end-semester experiment is complete.** The final evaluation uses 11,500 saved Qwen3 responses and 750 cached Laya feature records across English, Bengali, and Telugu. Use the [end-semester results and reproduction guide](endsem/README.md) for the held-out tables, figures, pinned configuration, and offline replay bundle. The [interactive demo](https://aryan1078.github.io/indic-step-lab/) walks through the setup and key results.
 
-Start with [TEAM_PLAN.md](TEAM_PLAN.md) for ownership and deadlines, [docs/PROTOCOL.md](docs/PROTOCOL.md) for the frozen experimental decisions, and [docs/LOCAL_RUN.md](docs/LOCAL_RUN.md) for local execution. [notebooks/colab.ipynb](notebooks/colab.ipynb) remains an optional alternative.
+## Mid-semester archive
+
+The rest of this README describes the preliminary 2,300-response pilot and original project plan. See [TEAM_PLAN.md](TEAM_PLAN.md), [docs/PROTOCOL.md](docs/PROTOCOL.md), and [docs/LOCAL_RUN.md](docs/LOCAL_RUN.md) for that stage. [notebooks/colab.ipynb](notebooks/colab.ipynb) is the original Colab setup.
 
 ## What is included
 

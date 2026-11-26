@@ -1,0 +1,11 @@
+{
+  "responses_checked": 6900,
+  "passed": true,
+  "issues": [],
+  "checks": [
+    "Pinned model name and revision",
+    "Recorded inference package versions",
+    "Output token cap and truncation/finish-reason consistency"
+  ],
+  "limit": "This checks recorded provenance and consistency; it is not semantic verification of the explanations."
+}

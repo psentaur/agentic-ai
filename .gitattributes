@@ -1,0 +1,4 @@
+# Scientific artifacts are checksummed as published, including line endings.
+endsem/** -text whitespace=cr-at-eol
+endsem/**/*.svg whitespace=cr-at-eol,-blank-at-eol
+endsem/results/heldout/format-sensitivity/review-candidates.csv whitespace=cr-at-eol,-blank-at-eol

@@ -1,0 +1,22 @@
+{
+  "feature_records": 750,
+  "development": 300,
+  "test": 450,
+  "device": "CPU",
+  "same_features_shared_by_both_solvers": true,
+  "api_charge_usd": 0,
+  "recorded_timing_includes": "Truncation/tokenization checks and local extraction; retry elapsed time if any",
+  "recorded_timing_excludes": [
+    "Model download",
+    "Model loading",
+    "Router execution",
+    "Qwen generation"
+  ],
+  "not_measured": [
+    "Energy cost",
+    "End-to-end live deployment latency",
+    "Controlled deployment speedup"
+  ],
+  "cached_replay_is_not_live_feature_latency": true,
+  "sdk_input_tokens_are_not_an_api_invoice": true
+}

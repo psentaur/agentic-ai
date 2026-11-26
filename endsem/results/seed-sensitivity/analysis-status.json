@@ -1,0 +1,11 @@
+{
+  "checked_at": "2026-11-18T18:28:06.196105+00:00",
+  "status": "complete",
+  "new_responses": 480,
+  "matched_original_responses": 240,
+  "cohort_problem_groups": 20,
+  "sampled_replicates": 3,
+  "scope": "additional development-only diagnostic; no primary policy selection or refitting",
+  "baseline_checkpoint_sha256": "e7ab955af1052b7248bfc1e1d077bd0a463156ac65e012d7adda6dab69176714",
+  "submission_prose_generated": false
+}

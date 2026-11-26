@@ -1,0 +1,13 @@
+﻿model,language,budget,problem_groups,different_strict_outcomes_across_three_samples,fraction
+qwen3-1.7b,en,4,20,4,0.2
+qwen3-1.7b,en,16,20,9,0.45
+qwen3-1.7b,bn,4,20,2,0.1
+qwen3-1.7b,bn,16,20,5,0.25
+qwen3-1.7b,te,4,20,1,0.05
+qwen3-1.7b,te,16,20,1,0.05
+qwen3-4b,en,4,20,4,0.2
+qwen3-4b,en,16,20,4,0.2
+qwen3-4b,bn,4,20,1,0.05
+qwen3-4b,bn,16,20,7,0.35
+qwen3-4b,te,4,20,3,0.15
+qwen3-4b,te,16,20,9,0.45

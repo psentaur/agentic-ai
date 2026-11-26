@@ -1,0 +1,50 @@
+{
+  "created_at": "2026-11-18T11:30:27.479258+00:00",
+  "freeze_sha256": "cf6fad8bfbd2faceb6233782aab2b31b5b22cff715a2d5e2588e51f9f036eebf",
+  "coverage": {
+    "smoke": {
+      "expected": 460,
+      "complete": 460,
+      "fraction": 1.0,
+      "complete_paired_ids": 10
+    },
+    "pilot": {
+      "expected": 2300,
+      "complete": 2300,
+      "fraction": 1.0,
+      "complete_paired_ids": 50
+    },
+    "development": {
+      "expected": 4600,
+      "complete": 4600,
+      "fraction": 1.0,
+      "complete_paired_ids": 100
+    },
+    "test": {
+      "expected": 6900,
+      "complete": 6900,
+      "fraction": 1.0,
+      "complete_paired_ids": 150
+    },
+    "overall": {
+      "expected": 11500,
+      "complete": 11500,
+      "fraction": 1.0
+    }
+  },
+  "provenance_audit": {
+    "responses_checked": 11500,
+    "passed": true,
+    "issues": [],
+    "checks": [
+      "Pinned model name and revision",
+      "Recorded inference package versions",
+      "Output token cap and truncation/finish-reason consistency"
+    ],
+    "limit": "This checks recorded provenance and consistency; it is not semantic verification of the explanations."
+  },
+  "laya_test_feature_records": 450,
+  "raw_policy": "Only complete newline-terminated records copied; source files not repaired or rewritten",
+  "model_weights_included": false,
+  "credentials_included": false
+}

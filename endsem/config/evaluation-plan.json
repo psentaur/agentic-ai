@@ -1,0 +1,45 @@
+{
+  "created_at": "2026-11-13T20:06:49.907479+00:00",
+  "stage": "Locked after development and before test generation",
+  "policies": [
+    "always_8",
+    "dev_best_global",
+    "dev_best_language",
+    "router",
+    "router_without_language",
+    "laya_router",
+    "accuracy_router",
+    "accuracy_router_without_language",
+    "laya_accuracy_router"
+  ],
+  "primary_score": "Unchanged strict numeric FINAL_ANSWER scorer; parsing failures and truncations remain in denominators",
+  "secondary_score": "Frozen numbered-prefix sensitivity only; never overwrites primary scores",
+  "routing_scope": "Native explanation budgets only. English-pivot conditions are evaluated as curves, not language-routing policies.",
+  "comparisons": {
+    "original": [
+      "router vs always_8, dev_best_global, dev_best_language, router_without_language",
+      "laya_router vs router, always_8, dev_best_global, dev_best_language"
+    ],
+    "secondary": [
+      "accuracy_router vs router, dev_best_global, dev_best_language",
+      "laya_accuracy_router vs accuracy_router, dev_best_global, dev_best_language"
+    ]
+  },
+  "uncertainty": "Original 2,000 bootstrap resamples, seed 42, grouped by problem ID. Fixed held-out predictions; no refitting inside resamples. Unadjusted exploratory intervals.",
+  "development_selection": "Original design plus explicitly secondary accuracy-oriented variants selected during development; not preregistered before development.",
+  "no_test_tuning": "No fitting, prompt/schema/threshold changes or policy selection using held-out outcomes. All nine policies reported for both solvers.",
+  "missing_features": "Complete-case dropping forbidden. A complete 450-record genuine feature grid is required for extended test evaluation. Deployment fallback does not stand in for missing experimental features.",
+  "explanation_semantics": "Automatic scores do not verify explanations. Independent human checks remain pending.",
+  "cost": "No Jev or paid API. Report local Laya extraction work separately from Qwen response tokens and generation time.",
+  "expected_test": {
+    "underlying_problems": 150,
+    "question_language_pairs": 450,
+    "qwen_responses": 6900,
+    "laya_feature_records": 450
+  },
+  "analysis_versions": {
+    "scikit-learn": "1.7.2",
+    "numpy": "2.3.3",
+    "joblib": "1.5.2"
+  }
+}

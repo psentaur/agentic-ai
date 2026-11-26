@@ -1,0 +1,30 @@
+{
+  "created_at": "2026-11-13T20:50:43.199771+00:00",
+  "type": "SDK probability serialization tolerance only",
+  "original_pretest_freeze_sha256": "a2c29b3e580b9272a0c073b46c0029a8c457f48d201df23330b67d51a1b04bc4",
+  "test_responses_already_generated": 96,
+  "test_correctness_used_for_fix": false,
+  "raw_sdk_probabilities": {
+    "a": 0.2929,
+    "b": 0.707
+  },
+  "sdk_behavior": "Pinned laya 0.3.20 rounds each binary option probability independently to four decimal places",
+  "old_mass_tolerance": 1e-05,
+  "new_mass_tolerance": 0.000100001,
+  "positive_feature_scores_changed": false,
+  "raw_probability_values_changed": false,
+  "feature_questions_or_settings_changed": false,
+  "models_retrained": false,
+  "scorer_changed": false,
+  "existing_cache_records_verified_unchanged": 749,
+  "original_validator_sha256": "1613238115866b252be2682f4fdead04fcc80ff939a7b91670b5816ac9e98afd",
+  "amended_validator_sha256": "4efc830d2388cedbd97c8d2e686bb3cf5f7025330b143f2a4877e9439f23d83d",
+  "existing_fitted_model_hashes": {
+    "router/qwen3-1.7b-extended.joblib": "6abc572a8f1f30f3db15d005be513d900c462ac467d36d5fed9ef2b331fe1a5a",
+    "router/qwen3-1.7b.joblib": "ae2a646a05369ab8ff2329bf084087d0536b0db6e53cce62f7c26ca47724fb94",
+    "router/qwen3-4b-extended.joblib": "0963971c42a1c3ebad01176e23c383ddefe8de52951ec3582a3e8e5479e3045b",
+    "router/qwen3-4b.joblib": "a22eaa66db9eb23b75432d8822c7a843e52a1f64bf01531e18187d0e1b3a5bdf"
+  },
+  "evidence": "diagnostics/rejected-laya-207-bn.json",
+  "amended_freeze_sha256": "cf6fad8bfbd2faceb6233782aab2b31b5b22cff715a2d5e2588e51f9f036eebf"
+}

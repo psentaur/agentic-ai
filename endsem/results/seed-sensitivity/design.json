@@ -1,0 +1,62 @@
+{
+  "created_at": "2026-11-14T09:03:08.815077+00:00",
+  "design_sha256": "62f2f20546234011da2a1d5b5f539acccf5bb01f8a9bb9fb5bb498a666ff5108",
+  "design": {
+    "study": "development-seed-sensitivity-v1",
+    "parent_context_hash": "81bd32954a6ad50504de6caa79d20263bc9c4abafc57078494fa37844893ab30",
+    "cohort_selection_seed": 20261114,
+    "cohort_ids": [
+      "mgsm-002",
+      "mgsm-013",
+      "mgsm-034",
+      "mgsm-037",
+      "mgsm-038",
+      "mgsm-073",
+      "mgsm-082",
+      "mgsm-125",
+      "mgsm-130",
+      "mgsm-135",
+      "mgsm-138",
+      "mgsm-152",
+      "mgsm-156",
+      "mgsm-157",
+      "mgsm-159",
+      "mgsm-171",
+      "mgsm-180",
+      "mgsm-201",
+      "mgsm-211",
+      "mgsm-241"
+    ],
+    "cohort_size": 20,
+    "pool": "50 non-pilot development problems generated on the laptop",
+    "models": [
+      "qwen3-1.7b",
+      "qwen3-4b"
+    ],
+    "languages": [
+      "en",
+      "bn",
+      "te"
+    ],
+    "requested_budgets": [
+      4,
+      16
+    ],
+    "reasoning_language": "same as question language",
+    "new_seed_ordinals": [
+      1,
+      2
+    ],
+    "new_responses_per_seed": 240,
+    "new_responses_total": 480,
+    "baseline_responses_reused": 240,
+    "maximum_optional_wall_hours": 12,
+    "optional_finish_cutoff": "2026-11-19T18:00:00+05:30",
+    "main_study_priority": true,
+    "start_only_after_frozen_main_evaluation_complete": true,
+    "classification": "additional development-only sensitivity, not a new primary test policy",
+    "main_model_or_scoring_changes": false,
+    "test_correctness_used_for_selection": false,
+    "analysis": "Report all three seed samples on the fixed 20-problem cohort. Strict and frozen numbered-prefix outcomes remain separate. No aggregate seed-sensitivity claim unless the full predeclared 480 new responses are present."
+  }
+}

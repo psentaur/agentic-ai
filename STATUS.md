@@ -1,5 +1,7 @@
 # Implementation status — October 13, 2026
 
+This is the historical mid-semester status. For the completed experiment, see [end-semester results and reproduction](endsem/README.md).
+
 ## Current report delivery
 
 The final preliminary report is `output/pdf/final-report.pdf`, with **four main-text pages and seven total**. BITS Pilani is the supplied affiliation; only four author names remain placeholders. The existing Overleaf project contains the same nine source inputs as the local package, verified byte for byte. pdfLaTeX / TeX Live 2026 compilation has zero errors, warnings, or overfull boxes; all seven pages passed visual inspection. See `results/local-nf4-v1/final-report/REPORT.md` and the current package verification in `dist/final-report-package-verification.json`. Historical Person 4 exports and evidence remain unchanged.

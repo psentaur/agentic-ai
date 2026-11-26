@@ -1,0 +1,5 @@
+﻿model,candidate,baseline,problem_ids,accuracy_difference,ci_low,ci_high,mean_output_token_difference,token_ci_low,token_ci_high,display_label
+qwen3-1.7b,laya_router,router,150,0.004444444444444444,-0.024444444444444442,0.031166666666666367,10.597777777777765,-56.54622222222223,78.18622222222217,Qwen3 (1.7 billion) | Shortest-success tree
+qwen3-1.7b,laya_accuracy_router,accuracy_router,150,-0.02222222222222222,-0.05999999999999999,0.015555555555555553,-86.11111111111106,-145.46227777777779,-29.0628333333334,Qwen3 (1.7 billion) | Success-rate tree
+qwen3-4b,laya_router,router,150,0.0,0.0,0.0,0.0,0.0,0.0,Qwen3 (4 billion) | Shortest-success tree
+qwen3-4b,laya_accuracy_router,accuracy_router,150,0.0022222222222222214,-0.02,0.026666666666666665,-65.31111111111115,-107.52161111111113,-20.067611111111113,Qwen3 (4 billion) | Success-rate tree

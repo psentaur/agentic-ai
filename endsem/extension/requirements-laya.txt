@@ -1,0 +1,8 @@
+# Isolated local Laya CPU extraction; do not install into the pinned Qwen GPU runtime.
+laya==0.3.20
+torch==2.11.0
+transformers==5.8.0
+tokenizers==0.22.2
+huggingface-hub==1.14.0
+safetensors==0.7.0
+numpy==2.3.3
